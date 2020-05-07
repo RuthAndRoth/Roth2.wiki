@@ -43,12 +43,12 @@ Rigging:
     * Slot 14: Hind limbs
     * Slot 15: Collision
     * Slot 16: All
-*      
-* Also packed into this file:
-   * Robin Wood templates used by permission.
-   * Eyeball template derived from the UV map of Linden Lab's eyeball mesh.
-   * Human skin derived from Eloh Eliot's skins.
-   * Eye texture by Ada Radius 
+      
+Also packed into this file:
+* Robin Wood templates used by permission.
+* Eyeball template derived from the UV map of Linden Lab's eyeball mesh.
+* Human skin derived from Eloh Eliot's skins.
+* Eye texture by Ada Radius 
 
 Ada Radius. www.adaradius.com  Last updated 2020-05-07 
 
