@@ -1,9 +1,11 @@
 Work in Progress
 
-* Revised Blender Mesh, upgrade to Blender 2.8 and Avatar Plugin for Blender 2.8, revised armature and rigging, vertex weigh changes and export to Collada. Ada Radius, Completed 2020-04-25 DRAFT7 in RuthAndRoth/Roth2/Contrib/Ada Radius
-* Revised combined single HUD, textures and scripts. In progress in RuthAndRoth/Roth2/Contrib/Serie Sumei
+* Revised Blender Mesh, upgrade to Blender 2.8 and Avatar Plugin for Blender 2.8, revised armature and rigging, vertex weigh changes and export to Collada. Completed 2020-04-25 by Ada Radius, DRAFT7 in RuthAndRoth/Roth2/Contrib/Ada Radius
+* Revised combined single HUD, textures and scripts. In progress by Serie Sumei in RuthAndRoth/Roth2/Contrib/Serie Sumei
 * Skins from Roth2 v1 HUD. Completed 2020-04-07 by Ai Austin in RuthAndRoth/Skins repository.
 * Elf Ears Update. Completed 2020-04-07 by Ai Austin in RuthAndRoth/Extras/Accessories/ElfEars
+* Distribution Box preparation for OpenSimulator. In progress by RuthAndRoth Resident and Ai Austin.
+* Distribution Box preparation for Second Life. In progress by RuthAndRoth Resident and Serie Sumei.
 
 To Do
 
