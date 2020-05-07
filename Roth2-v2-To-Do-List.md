@@ -4,7 +4,7 @@ Work in Progress
 * Revised combined single HUD, textures and scripts. **In progress:** by Serie Sumei in RuthAndRoth/Roth2/Contrib/Serie Sumei
 * Skins from Roth2 v1 HUD. **Completed:** 2020-04-07 by Ai Austin in RuthAndRoth/Skins repository.
 * Skins, avatar basic parts, useful alpha masks, simple underwear. **In progress**: by Ai Austin.
-* Elf Ears Update. Completed 2020-04-07 by Ai Austin in RuthAndRoth/Extras/Accessories/ElfEars
+* Elf Ears Update. **Completed:** 2020-04-07 by Ai Austin in RuthAndRoth/Extras/Accessories/ElfEars
 * Distribution Box preparation for OpenSimulator. **In progress:** by RuthAndRoth Resident and Ai Austin.
 * Distribution Box preparation for Second Life. **In progress:** by RuthAndRoth Resident and Serie Sumei.
 * README, LICENSE, README and Box art. **In progress:** by Ai Austin and Serie Sumei.
