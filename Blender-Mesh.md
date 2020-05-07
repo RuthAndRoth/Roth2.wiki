@@ -16,7 +16,8 @@ Open Source License and Credits:
 * Copyright ©2003-2020 Linden Research, Inc. Licensed under Creative Commons Attribution-Share Alike 3.0 unless otherwise noted.
 * https://creativecommons.org/licenses/by/3.0/
 * https://community.secondlife.com/forums/topic/34082-avatar-model-and-clothing-files-now-have-an-updated-license/
-* 
+
+Rigging:
 * avatar_skeleton.xml - https://bitbucket.org/lindenlab/viewer-release
 * 
 * Skeleton.Female.blend and Skeleton.Male.blend - http://wiki.secondlife.com/wiki/Mesh/Rigging_Fitted_Mesh downloads
@@ -24,7 +25,7 @@ Open Source License and Credits:
 * female_2016_08_05.dae and male_2016_08_05.dae - http://wiki.secondlife.com/wiki/Project_Bento_Testing downloads 
 * 
 * Bone layers for male_2016-08-05
-* Rebuilt armature are based mostly on group structure in avatar_skeleton.xml
+* Rebuilt armature based mostly on group structure in avatar_skeleton.xml
 * Top Row / Second Row
     * Slot 01: Torso & Head / mEye 
     * Slot 02: Spine
