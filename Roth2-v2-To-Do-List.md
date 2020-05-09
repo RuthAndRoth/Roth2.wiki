@@ -15,4 +15,4 @@ To Do
 
 * Skin and Eye Thumbnails for HUDs - Ai Austin and Serie Sumei.
 * Jeans/Pants rigged and suitable for revised Roth2v2 mesh - **TBA**
-* Nail adaptation using Sundance haiku Ruth2v3 fingernails short and toenails for flat feet - **TBA**
+* Nail adaptation using Sundance Haiku Roth2 v1 Blender mesh (ro2_9k_v1.blend) fingernails and toenails for flat feet - **TBA**
