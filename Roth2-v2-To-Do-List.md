@@ -5,6 +5,7 @@ Work in Progress
 * Skins from Roth2 v1 HUD. **Completed:** 2020-04-07 by Ai Austin in RuthAndRoth/Skins repository.
 * Skins, avatar basic parts, useful alpha masks, simple underwear. **In progress**: by Ai Austin.
 * Elf Ears Update. **Completed:** 2020-04-07 by Ai Austin in RuthAndRoth/Extras/Accessories/ElfEars
+* Skin and Eye Thumbnails for HUDs. **In progress:** by Ai Austin and Serie Sumei.
 * Distribution Box preparation for OpenSimulator. **In progress:** by RuthAndRoth Resident and Ai Austin.
 * Distribution Box preparation for Second Life. **In progress:** by RuthAndRoth Resident and Serie Sumei.
 * README, LICENSE, README and Box art. **In progress:** by Ai Austin and Serie Sumei.
@@ -13,6 +14,5 @@ Work in Progress
 
 To Do
 
-* Skin and Eye Thumbnails for HUDs - Ai Austin and Serie Sumei.
 * Jeans/Pants rigged and suitable for revised Roth2v2 mesh - **TBA**
 * Nail adaptation using Sundance Haiku Roth2 v1 Blender mesh (ro2_9k_v1.blend) fingernails and toenails for flat feet - **TBA**
