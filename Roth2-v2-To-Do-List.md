@@ -15,4 +15,4 @@ Work in Progress
 To Do
 
 * Jeans/Pants rigged and suitable for revised Roth2 v2 mesh. Something like the classic avatar pants with length=96. They get a bit 1970s wide bottom flare style if you use length=100. Using standard lower avatar template. Ideally they could be made with a monochrome texture that can be tinted by the user. Classic avatar pants/jeans added using BoM stick tightly to the body mesh shape and lower leg - **TBA**
-* Nail adaptation using Sundance Haiku Roth2 v1 Blender mesh (ro2_9k_v1.blend) fingernails and toenails for flat feet - **TBA**
+* Nail adaptation using Roth2 v1 (Roth 2.0 RC#1) Dev Kit fingernails and toenails for flat feet in archive-ruth-rc3 branch /Mesh/Avatar Roth/Release/osRoth2_CurrentRelease_DevKit_RC#1.blend - **TBA**
