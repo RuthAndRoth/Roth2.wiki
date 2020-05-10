@@ -1,4 +1,4 @@
-Roth2 v1 (Roth 2.0 RC#1) Blender file (ro2_9k_v1.blend) incorporates fingernails and toenails suitable for Roth2, but those will need adjustment for the new Roth2 v2 mesh.
+Roth2 v1 (Roth 2.0 RC#1) Blender Dev Kit file (in archive-ruth-rc3 branch /Mesh/Avatar Roth/Release/osRoth2_CurrentRelease_DevKit_RC#1.blend ) incorporates fingernails and toenails suitable for Roth2, but those will need adjustment for the new Roth2 v2 mesh.
 
 At 19:40 6-May-2020, Sundance Haiku wrote:
 Wonderful to hear you are close to finishing up a Roth package.  You are more than welcome to use Ruth fingernails for Roth. Use the short fingernail for the hands.  They are not gender specific and should work fine? 
