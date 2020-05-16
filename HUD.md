@@ -6,4 +6,6 @@ The initial skins in the HUD use those available in the Roth2 v1 HUD: four skins
 
 HUD design and scripting by Serie Sumei based on heavily modified versions of the scripts from the Roth2 v1 HUD.
 
+A debug facility and further skin texturing options are available if the "r2_hud_debug v3.0" script (provided in the Extras box) is put into the contents of the HUD. Then do a log mouse click on the HUD and on mouse release the debug menu will open.
+
 [[https://serie-ous.style/ss/ruth/hud/]]
