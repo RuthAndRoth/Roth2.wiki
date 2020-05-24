@@ -1,14 +1,14 @@
 Work in Progress
 
-* Revised Blender Mesh, upgrade to Blender 2.8 and Avatar Plugin for Blender 2.8, revised armature and rigging, vertex weigh changes and export to Collada. **Completed:** 2020-04-25 by Ada Radius, DRAFT7 in RuthAndRoth/Roth2/Contrib/Ada Radius
+* Revised Blender Mesh, upgrade to Blender 2.8 and Avatar Plugin for Blender 2.8, revised armature and rigging, vertex weigh changes and export to Collada. **Completed:** 2020-05-23 by Ada Radius, DRAFT8_4 in RuthAndRoth/Roth2/Contrib/Ada Radius
 * Revised combined single HUD, textures and scripts. **Completed:** 2020-05-13 by Serie Sumei in RuthAndRoth/Roth2/Contrib/Serie Sumei
 * Skins from Roth2 v1 HUD. **Completed:** 2020-04-07 by Ai Austin in RuthAndRoth/Skins repository.
-* Skins, avatar basic parts, useful alpha masks, simple underwear. **Completed:**: 2020-05-12 by Ai Austin.
+* Skins, avatar basic parts, useful alpha masks, simple underwear. **Completed:**: 2020-05-23 by Ai Austin.
 * Elf Ears Update. **Completed:** 2020-04-07 by Ai Austin in RuthAndRoth/Extras/Accessories/ElfEars
 * Skin and Eye Thumbnails for HUDs. **Completed:** 2020-05-12 by Ai Austin and Serie Sumei.
-* Distribution Box preparation for OpenSimulator. **Completed:** 2020-05-13 by RuthAndRoth Resident and Ai Austin.
-* Distribution Box preparation for Second Life. **Completed:** 2020-05-13 by RuthAndRoth Resident and Serie Sumei.
-* README, LICENSE, README and Box art. **Completed:** 2020-05-13 by Ai Austin and Serie Sumei.
+* Distribution Box preparation for OpenSimulator. **Completed:** 2020-05-23 by RuthAndRoth Resident and Ai Austin.
+* Distribution Box preparation for Second Life. **Completed:** 2020-05-23 by RuthAndRoth Resident and Serie Sumei.
+* README, LICENSE, README and Box art. **Completed:** 2020-05-23 by Ai Austin and Serie Sumei.
 
 * Viewers capable of Bakes on Mesh in Second Life and OpenSimulator. Roth2 v2 is designed to work well with BoM though it can also work with old style skin appliers. Many third party viewers already support BoM. Firestorm 6.3.9 for OpenSimulator and later is needed for BoM. **In progress:** by Beq Janus.
 
