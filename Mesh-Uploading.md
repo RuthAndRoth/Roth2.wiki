@@ -11,5 +11,5 @@ Details of settings to use when uploading Collada (.dae) mesh to OpenSimulator a
   * Roth2 v2 Hands - High Default (approx. 6,488), Medium 50% of default (approx. 3,244), Low 2, Lowest 2.
   * Roth2 v2 Head - High Default (approx. 3,534), Medium 50% of default (approx. 1,766), Low 8, Lowest 8.
   * Roth2 v2 Body (Body+Feet+Hands) - High Default (approx. 20,048), Medium 50% of default (approx. 15,023), Low 7, Lowest 7.
-* Roth2 v2 HeadVNeck (Head+Vneck) - High Default (approx. 3,744), Medium 50% of default (approx. 1,872), Low 5, Lowest 5.
+  * Roth2 v2 HeadVNeck (Head+Vneck) - High Default (approx. 3,744), Medium 50% of default (approx. 1,872), Low 5, Lowest 5.
 * For further information on LOD and other settings see [[https://github.com/RuthAndRoth/Reference/blob/master/Documentation/Mesh%20Uploads.md]] - (RuthAndRoth/Reference//Documentation/Mesh Uploads.md)
