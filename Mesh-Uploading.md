@@ -4,7 +4,7 @@ Details of settings to use when uploading Collada (.dae) mesh to OpenSimulator a
 * For OpenSimulator use Firestorm 6.3.9 (or later) for OpenSimulator. Firestorm 6.3.9 includes an updated mesh uploader by Beq Janus.
 * All mesh elements uploaded have a physics model set from a very simple triangle (PhysicsTriPlane.dae) 
 * Options: Scale 1.0, Do not include textures, include skin weight, do not include joint positions.
-*LOD Recommendations:
+* LOD Recommendations:
   * Roth2 v2 Body - High Default (approx. 19,068), Medium 50% of default (approx. 9,534), Low 5, Lowest 5.
   * Roth2 v2 Feet - High Default (approx. 4,908), Medium 50% of default (approx. 2453), Low 2, Lowest 2.
   * Full (Body+Feet+Hands+Head) - High Default (approx. 33,538), Medium 50% of default (approx. 16,769), Low 9, Lowest 9.
