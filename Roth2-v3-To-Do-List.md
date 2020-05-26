@@ -5,6 +5,7 @@ For priorities maybe use ** or *** on a line. Avoid the initial * as that indica
 * Neck fixer to close gap, inworld, between mesh body and system head. (Ada looking into system head rigging/morph data, need help from a programmer who knows xml in this context) 
 * Normal and specular maps - create more detail on the mesh
 * Consider a way to select None for the hand pose (to go back to the relaxed hand animation) rather than having to select another specific pose.
+* Have alpha area indications in HUD be in sync when using either the buttons or click on the figure.
 
 **Items left over from Roth2 v2**
 
