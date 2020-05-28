@@ -10,7 +10,7 @@ Work in Progress
 * Distribution Box preparation for Second Life. **Completed:** 2020-05-24 by RuthAndRoth Resident and Serie Sumei.
 * README, LICENSE, README and Box art. **Completed:** 2020-05-24 by Ai Austin and Serie Sumei.
 
-* Viewers capable of Bakes on Mesh in Second Life and OpenSimulator. Roth2 v2 is designed to work well with BoM though it can also work with old style skin appliers. Many third party viewers already support BoM. Firestorm 6.3.9 for OpenSimulator and later is needed for BoM. **In progress:** by Beq Janus.
+* Viewers capable of Bakes on Mesh in Second Life and OpenSimulator. Roth2 v2 is designed to work well with BoM though it can also work with old style skin appliers. Many third party viewers already support BoM. Firestorm 6.3.9.58205 for OpenSimulator and later is needed for BoM. **Completed:** 2020-05-27 by Beq Janus and Firestorm team.
 
 To Do (or left for Roth2 v3)
 
